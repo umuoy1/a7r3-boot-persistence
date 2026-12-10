@@ -1,0 +1,12 @@
+# Build outputs & temporary test artifacts
+build/
+dist/
+out/
+*.o
+*.so
+*.elf
+*.bin
+*.dSYM/
+__pycache__/
+*.pyc
+.DS_Store

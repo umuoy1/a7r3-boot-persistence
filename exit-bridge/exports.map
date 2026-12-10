@@ -1,0 +1,1 @@
+{ global: a7r_exit_bridge_arm; local: *; };

@@ -1,0 +1,4 @@
+# Early boot guardian and explicit runtime failure recovery hook (/tmp/profile).
+if [ -x /usr/bin/a7r-boot-guard.elf ]; then
+    /usr/bin/a7r-boot-guard.elf >/dev/null 2>&1 || :
+fi
